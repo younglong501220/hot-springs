@@ -1,0 +1,6 @@
+{
+  "name": "角落小夥伴：暖呼呼溫泉",
+  "description": "療癒系 3D 日式溫泉旅館模擬遊戲：角落小夥伴泡湯、角落疊疊樂雙倍收益、設施升級與日夜石燈籠點燈。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
